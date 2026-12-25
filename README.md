@@ -42,6 +42,10 @@ Electrical Engineering student at **Drexel University** (Honors, Class of 2029).
 **Robotics:** ROS · UR3 · LiDAR · MuJoCo<br>
 **Design:** Fusion 360 · AutoCAD · 3D printing
 
+## Badges
+
+<a href="https://holopin.io/@zararharoonkhokhar"><img src="https://holopin.me/zararharoonkhokhar" width="550" alt="Holopin badge board showing the Robot Sim Jam badge from Viam"></a>
+
 ## Coursework
 
 **ECE 105:** [course repos](https://github.com/search?q=user%3AZarar-Haroon-Khokhar+topic%3Aece105&type=repositories)
