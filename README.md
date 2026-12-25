@@ -22,7 +22,7 @@ Electrical Engineering student at **Drexel University** (Honors, Class of 2029).
 | Project | What it does | Built with |
 |---|---|---|
 | **V.I.T.A.L. Smart Seat Belt** | Prototype that detects an incapacitated driver, escalates alerts and can trigger braking | Custom PCB, ECG, IMU, BLE |
-| **Infant Safety Monitor**<br>🥇 IEEE Iron-Circuit Hackathon | Blanket sensor unit that sends a different alert to a parent's wristband for each risk, with no WiFi needed | ESP32, ESP-NOW |
+| [**Infant Safety Monitor**](https://github.com/Zarar-Haroon-Khokhar/infant-safety-monitor)<br>🥇 IEEE Iron-Circuit Hackathon | Blanket sensor unit that sends a different alert to a parent's wristband for each risk, with no WiFi needed | ESP32, ESP-NOW |
 
 ### ⚡ Vehicles and flight
 
